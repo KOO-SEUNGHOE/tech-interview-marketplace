@@ -1,0 +1,14 @@
+{
+  "name": "tech-interview-marketplace",
+  "description": "코딩하면서 쌓인 기술 · 에러 경험을 기술 면접 연습으로 바꿔 주는 tech-interview 플러그인",
+  "owner": {
+    "name": "KOO-SEUNGHOE"
+  },
+  "plugins": [
+    {
+      "name": "tech-interview",
+      "description": "PostToolUse · PostToolUseFailure 로 사용 기술과 에러를 조용히 기록 → SessionStart 에 한 줄 알림 → /tech-interview:interview 로 내 작업 기반 면접 연습",
+      "source": "./plugins/tech-interview"
+    }
+  ]
+}

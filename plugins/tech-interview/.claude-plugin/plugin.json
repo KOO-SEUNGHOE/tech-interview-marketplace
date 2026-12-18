@@ -1,0 +1,11 @@
+{
+  "name": "tech-interview",
+  "version": "1.0.0",
+  "description": "코딩 흐름은 끊지 않고 사용 기술 · 겪은 에러를 조용히 기록했다가, 내가 원할 때 '내 작업 기반' 기술 면접 질문으로 연습시켜 주는 훅 플러그인 (Windows · macOS · Linux, Python 필요)",
+  "author": {
+    "name": "KOO-SEUNGHOE"
+  },
+  "homepage": "https://github.com/KOO-SEUNGHOE/tech-interview-marketplace",
+  "repository": "https://github.com/KOO-SEUNGHOE/tech-interview-marketplace",
+  "license": "MIT"
+}
